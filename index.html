@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Tic Tac Toe</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="bg" aria-hidden="true"></div>
+
+  <main class="wrap">
+    <header class="top">
+      <div class="title">
+        <div class="logo">❖</div>
+        <div>
+          <h1>Tic Tac Toe</h1>
+          <p class="muted">Two-player • X vs O</p>
+        </div>
+      </div>
+
+      <div class="statusCard" aria-live="polite">
+        <div class="label">Current turn</div>
+        <div class="turn" id="turnText">X</div>
+        <div class="hint" id="messageText">Make your move.</div>
+      </div>
+    </header>
+
+    <section class="boardCard">
+      <div class="board" id="board" role="grid" aria-label="Tic Tac Toe board">
+        <!-- 9 cells -->
+      </div>
+
+      <div class="controls">
+        <button id="restartBtn" class="btn" type="button">Restart Game</button>
+      </div>
+    </section>
+
+    <section class="scoreRow" aria-label="Scores">
+      <article class="scoreCard" data-animate>
+        <h2>Player X</h2>
+        <div class="score" id="scoreX">0</div>
+      </article>
+      <article class="scoreCard" data-animate>
+        <h2>Player O</h2>
+        <div class="score" id="scoreO">0</div>
+      </article>
+    </section>
+
+    <footer class="foot muted">
+      Hover over cells for a highlight. Smooth animations included.
+    </footer>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
+
